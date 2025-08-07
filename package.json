@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@azure/identity": "^4.11.1",
+    "ffmpeg-static": "^5.2.0",
+    "mic": "^2.1.2",
+    "node-audiorecorder": "^3.0.0",
+    "openai": "^5.12.0"
+  }
+}
